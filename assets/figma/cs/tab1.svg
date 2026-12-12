@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#233;&#161;&#185;&#231;&#155;&#174; &#194;&#183; &#229;&#156;&#134;&#232;&#167;&#146;&#229;&#155;&#190;&#230;&#160;&#135;">
+<path id="&#232;&#189;&#174;&#229;&#187;&#147;" d="M4 9C4 7 5 6 7 6H12L15 9H23C25 9 26 10 26 12V22C26 24 25 25 23 25H7C5 25 4 24 4 22V9Z" fill="url(#paint0_radial_0_163)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint1_linear_0_163)"/>
+<path id="&#231;&#187;&#134;&#232;&#138;&#130;" d="M10 16H20M10 20H16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint2_linear_0_163)"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_163" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.16 8.85) scale(18.7 16.15)">
+<stop stop-color="#065CF8" stop-opacity="0.39"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint1_linear_0_163" x1="4" y1="6" x2="26" y2="6" gradientUnits="userSpaceOnUse">
+<stop stop-color="#065CF8"/>
+<stop offset="1" stop-color="#469FFF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_163" x1="10" y1="16" x2="20" y2="16" gradientUnits="userSpaceOnUse">
+<stop stop-color="#065CF8"/>
+<stop offset="1" stop-color="#469FFF"/>
+</linearGradient>
+</defs>
+</svg>

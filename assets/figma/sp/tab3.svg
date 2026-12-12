@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#228;&#190;&#155;&#232;&#180;&#167; &#194;&#183; &#229;&#156;&#134;&#232;&#167;&#146;&#229;&#155;&#190;&#230;&#160;&#135;">
+<path id="&#232;&#189;&#174;&#229;&#187;&#147;" d="M4 6.5H16.5C17.5 6.5 18 7 18 8V10H22C22.6667 10 23.2333 10.3333 23.7 11L27 15.5V21H3V8C3 7 3.33333 6.5 4 6.5Z" fill="url(#paint0_radial_0_244)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#ABB0BA"/>
+<path id="&#231;&#187;&#134;&#232;&#138;&#130;" d="M18 10V15.5H27M7 11H13M7 15H11" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#ABB0BA"/>
+<path id="&#232;&#189;&#166;&#232;&#189;&#174;" d="M11 22C11 22.663 10.7366 23.2989 10.2678 23.7678C9.79893 24.2366 9.16304 24.5 8.5 24.5C7.83696 24.5 7.20107 24.2366 6.73223 23.7678C6.26339 23.2989 6 22.663 6 22C6 21.337 6.26339 20.7011 6.73223 20.2322C7.20107 19.7634 7.83696 19.5 8.5 19.5C9.16304 19.5 9.79893 19.7634 10.2678 20.2322C10.7366 20.7011 11 21.337 11 22ZM24 22C24 22.663 23.7366 23.2989 23.2678 23.7678C22.7989 24.2366 22.163 24.5 21.5 24.5C20.837 24.5 20.2011 24.2366 19.7322 23.7678C19.2634 23.2989 19 22.663 19 22C19 21.337 19.2634 20.7011 19.7322 20.2322C20.2011 19.7634 20.837 19.5 21.5 19.5C22.163 19.5 22.7989 19.7634 23.2678 20.2322C23.7366 20.7011 24 21.337 24 22Z" fill="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#ABB0BA"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_244" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.72 8.675) scale(20.4 12.325)">
+<stop stop-color="#ABB0BA" stop-opacity="0.39"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

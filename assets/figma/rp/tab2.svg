@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#233;&#162;&#134;&#230;&#150;&#153; &#194;&#183; &#229;&#156;&#134;&#232;&#167;&#146;&#229;&#155;&#190;&#230;&#160;&#135;">
+<path id="&#232;&#189;&#174;&#229;&#187;&#147;" d="M8 5H22C22.6667 5 23.2 5.33333 23.6 6L26.5 11V23C26.5 24.6667 25.6667 25.5 24 25.5H6C4.33333 25.5 3.5 24.6667 3.5 23V11L6.4 6C6.8 5.33333 7.33333 5 8 5Z" fill="url(#paint0_radial_0_329)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke="#ABB0BA"/>
+<path id="&#231;&#187;&#134;&#232;&#138;&#130;" d="M4 11H26M15 14V21M18.5 17.5L15 21L11.5 17.5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke="#ABB0BA"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_329" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.44 8.075) scale(19.55 17.425)">
+<stop stop-color="#ABB0BA" stop-opacity="0.46"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

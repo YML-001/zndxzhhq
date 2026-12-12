@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="21.9" height="25.9" viewBox="0 0 21.9 25.9" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group">
+<path id="Vector" d="M3.95 0.95H14.95L20.95 6.95V21.95C20.95 22.7456 20.6339 23.5087 20.0713 24.0713C19.5087 24.6339 18.7456 24.95 17.95 24.95H3.95C3.15435 24.95 2.39129 24.6339 1.82868 24.0713C1.26607 23.5087 0.95 22.7456 0.95 21.95V3.95C0.95 3.15435 1.26607 2.39129 1.82868 1.82868C2.39129 1.26607 3.15435 0.95 3.95 0.95Z" fill="url(#paint0_radial_0_332)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke="#ABB0BA"/>
+<path id="Vector_2" d="M14.95 0.95V4.95C14.95 5.48043 15.1607 5.98914 15.5358 6.36421C15.9109 6.73929 16.4196 6.95 16.95 6.95H20.95M5.95 11.95H15.95M5.95 16.95H15.95M5.95 20.95H11.95" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke="#ABB0BA"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_332" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(18.67 4.55) scale(20.4)">
+<stop stop-color="#ABB0BA" stop-opacity="0.46"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
